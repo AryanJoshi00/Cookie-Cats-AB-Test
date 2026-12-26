@@ -69,3 +69,7 @@ KPIs tracked:
 | `ab_test_analysis.py` | Python z-test script |
 | `powerbi_data.csv` | Cleaned export for Power BI |
 | `dashboard_screenshot.png` | Power BI dashboard screenshot |
+
+## License
+
+The analysis code is under the [MIT License](LICENSE). The dataset is from Kaggle and keeps its own terms.
