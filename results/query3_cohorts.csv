@@ -1,0 +1,9 @@
+version,cohort,users,day7_retention_pct
+gate_30,1_zero_rounds,1937,0.83
+gate_30,2_early_1to10,15736,1.93
+gate_30,3_mid_11to40,13739,10.29
+gate_30,4_engaged_40plus,13288,50.93
+gate_40,1_zero_rounds,2057,0.63
+gate_40,2_early_1to10,16259,1.94
+gate_40,3_mid_11to40,13573,9.39
+gate_40,4_engaged_40plus,13600,49.09

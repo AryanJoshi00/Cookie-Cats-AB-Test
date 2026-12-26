@@ -73,3 +73,7 @@ KPIs tracked:
 ## License
 
 The analysis code is under the [MIT License](LICENSE). The dataset is from Kaggle and keeps its own terms.
+
+## Files added
+- `powerbi/` - the Power BI dashboard file
+- `results/` - outputs of the three queries in `analysis.sql`
